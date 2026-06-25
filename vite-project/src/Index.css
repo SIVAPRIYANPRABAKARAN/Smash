@@ -1,0 +1,136 @@
+:root {
+  --text: #4a2b31;
+  --text-h: #b11226;
+  --bg: #f8f5f0;
+  --border: #e7d8da;
+  --code-bg: #f2ede6;
+
+  --accent: #b11226;
+  --accent-bg: rgba(177, 18, 38, 0.10);
+  --accent-border: rgba(177, 18, 38, 0.40);
+
+  --social-bg: rgba(242, 237, 230, 0.7);
+
+  --shadow:
+    rgba(177, 18, 38, 0.12) 0 10px 15px -3px,
+    rgba(177, 18, 38, 0.08) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+  background-color: #f8f5f0;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(177,18,38,0.04) 2px, transparent 2px),
+    radial-gradient(circle at 80% 80%, rgba(177,18,38,0.04) 2px, transparent 2px);
+  background-size: 50px 50px;
+}
+
+#root {
+  width: 1400px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  background: var(--bg);
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+}
+
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+}
+
+@media (max-width: 1024px) {
+  h2 {
+    font-size: 20px;
+  }
+}
+
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: #d7263d;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
